@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNGU. - Beautiful Flowers Delivered</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Top Bar -->
+    <div class="bg-[#2a2a2a] text-white text-[11px] md:text-[13px] py-2.5 px-4 relative flex justify-center items-center tracking-wide font-medium">
+        <p>All featured product 50% off <a href="#" class="ml-1 hover:text-gray-300 transition">Shop Now</a></p>
+        <button class="absolute right-4 top-1/2 transform -translate-y-1/2 text-white hover:text-gray-300">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white py-5 shadow-sm sticky top-0 z-50 fade-in">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0">
+            <!-- Logo -->
+            <div class="flex items-center text-3xl md:text-4xl font-bold brand-font text-[#2a2a2a]">
+                <div class="mr-2 text-[#ff5252]">
+                    <svg class="w-8 h-8 md:w-10 md:h-10" viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="#ff5252" stroke-width="1.5"/>
+                        <circle cx="20" cy="20" r="14" stroke="#ff5252" stroke-width="1.5"/>
+                        <path d="M20 28V34" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M14 24C14 24 16 30 20 30C24 30 26 24 26 24" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M20 10C20 10 14 16 14 24" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M20 10C20 10 26 16 26 24" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M20 10V22" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                Kngu.
+            </div>
+            
+            <!-- Navigation -->
+            <nav class="hidden md:flex space-x-8 text-[13px] font-bold uppercase tracking-wider text-[#2a2a2a] items-center">
+                <a href="#" class="hover:text-[#ff5252] transition">Home</a>
+                <a href="#" class="hover:text-[#ff5252] transition flex items-center">Shop <svg class="w-3.5 h-3.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+                <a href="#" class="hover:text-[#ff5252] transition flex items-center">Blog <svg class="w-3.5 h-3.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+                <a href="#" class="hover:text-[#ff5252] transition flex items-center">Pages <svg class="w-3.5 h-3.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+                <a href="#" class="hover:text-[#ff5252] transition">Contact</a>
+            </nav>
+
+            <!-- Right Actions -->
+            <div class="flex items-center space-x-6 text-[#2a2a2a]">
+                <div class="hidden lg:flex items-center border-b border-transparent hover:border-gray-300 transition pb-1">
+                    <input type="text" placeholder="Search our store" class="text-[13px] outline-none w-36 placeholder-[#a0a0a0] text-[#2a2a2a]">
+                    <button class="hover:text-[#ff5252] transition ml-2 text-[#a0a0a0]"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>
+                </div>
+                <button class="hover:text-[#ff5252] transition"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg></button>
+                <button class="hover:text-[#ff5252] transition relative">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                    <span class="absolute -top-1.5 -right-1.5 bg-[#ff5252] text-white text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center">3</span>
+                </button>
+                <!-- Hamburger Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden hover:text-[#ff5252] transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] transform -translate-x-full transition-transform duration-300 ease-in-out md:hidden flex flex-col">
+        <div class="p-5 flex justify-between items-center border-b border-gray-100">
+            <div class="flex items-center text-3xl font-bold brand-font text-[#2a2a2a]">
+                <div class="mr-2 text-[#ff5252]">
+                    <svg class="w-8 h-8" viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="#ff5252" stroke-width="1.5"/>
+                        <circle cx="20" cy="20" r="14" stroke="#ff5252" stroke-width="1.5"/>
+                        <path d="M20 28V34" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M14 24C14 24 16 30 20 30C24 30 26 24 26 24" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M20 10C20 10 14 16 14 24" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M20 10C20 10 26 16 26 24" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M20 10V22" stroke="#ff5252" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                Kngu.
+            </div>
+            <button id="close-menu-btn" class="text-[#2a2a2a] hover:text-[#ff5252] transition">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+        </div>
+        <nav class="flex flex-col p-6 space-y-6 text-[15px] font-bold uppercase tracking-wider text-[#2a2a2a]">
+            <a href="#" class="hover:text-[#ff5252] transition">Home</a>
+            <a href="#" class="hover:text-[#ff5252] transition flex items-center justify-between border-b border-gray-100 pb-4">Shop <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+            <a href="#" class="hover:text-[#ff5252] transition flex items-center justify-between border-b border-gray-100 pb-4">Blog <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+            <a href="#" class="hover:text-[#ff5252] transition flex items-center justify-between border-b border-gray-100 pb-4">Pages <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+            <a href="#" class="hover:text-[#ff5252] transition">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[400px] sm:min-h-[500px] md:min-h-[650px] flex items-center overflow-hidden" id="hero-slider">
+        <!-- Slide 1 -->
+        <div class="hero-slide absolute inset-0 bg-cover bg-center bg-no-repeat transition-opacity duration-1000 opacity-100 z-10 flex items-center" style="background-image: url('images/hero_flowers_1.webp');">
+            <div class="absolute inset-0 bg-white bg-opacity-30 fade-in"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative w-full mt-10 md:mt-0 slide-in-left">
+                <div class="w-full max-w-xl text-center md:text-left mx-auto md:mx-0">
+                    <div class="flex items-center justify-center md:justify-start mb-4 md:mb-6">
+                        <div class="h-8 md:h-10 w-[2px] bg-[#2a2a2a] mr-3"></div>
+                        <p class="text-[11px] md:text-[13px] font-medium leading-snug text-[#2a2a2a] text-left">20% Off For<br>New Members</p>
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl md:text-[54px] font-medium text-[#2a2a2a] mb-3 md:mb-5 leading-tight tracking-tight">HAPPY MOTHER'S DAY!</h1>
+                    <p class="text-[#666666] mb-6 md:mb-8 text-[13px] md:text-[16px]">Bouquets your mom will love!</p>
+                    <button class="bg-[#ff5252] hover:bg-[#e04343] text-white font-bold text-[10px] md:text-[12px] py-3 px-6 md:py-3.5 md:px-8 rounded-full transition-colors tracking-wide uppercase shadow-sm">START SHOPPING</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="hero-slide absolute inset-0 bg-cover bg-center bg-no-repeat transition-opacity duration-1000 opacity-0 z-0 flex items-center pointer-events-none" style="background-image: url('images/hero_flowers_2.webp');">
+            <div class="absolute inset-0 bg-white bg-opacity-30"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative w-full mt-10 md:mt-0">  
+                <div class="w-full max-w-xl text-center md:text-left mx-auto md:mx-0">
+                    <div class="flex items-center justify-center md:justify-start mb-4 md:mb-6">
+                        <div class="h-8 md:h-10 w-[2px] bg-[#2a2a2a] mr-3"></div>
+                        <p class="text-[11px] md:text-[13px] font-medium leading-snug text-[#2a2a2a] text-left">Spring Collection<br>Has Arrived</p>
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl md:text-[54px] font-medium text-[#2a2a2a] mb-3 md:mb-5 leading-tight tracking-tight">FRESH SPRING BLOOMS</h1>
+                    <p class="text-[#666666] mb-6 md:mb-8 text-[13px] md:text-[16px]">Bring the colors of spring into your home!</p>
+                    <button class="bg-[#ff5252] hover:bg-[#e04343] text-white font-bold text-[10px] md:text-[12px] py-3 px-6 md:py-3.5 md:px-8 rounded-full transition-colors tracking-wide uppercase shadow-sm">DISCOVER MORE</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="hero-slide absolute inset-0 bg-cover bg-center bg-no-repeat transition-opacity duration-1000 opacity-0 z-0 flex items-center pointer-events-none" style="background-image: url('images/hero_flowers_3.webp');">
+            <div class="absolute inset-0 bg-white bg-opacity-30"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative w-full mt-10 md:mt-0">
+                <div class="w-full max-w-xl text-center md:text-left mx-auto md:mx-0">
+                    <div class="flex items-center justify-center md:justify-start mb-4 md:mb-6">
+                        <div class="h-8 md:h-10 w-[2px] bg-[#2a2a2a] mr-3"></div>
+                        <p class="text-[11px] md:text-[13px] font-medium leading-snug text-[#2a2a2a] text-left">Best Seller<br>Arrangements</p>
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl md:text-[54px] font-medium text-[#2a2a2a] mb-3 md:mb-5 leading-tight tracking-tight">LOVE & ROMANCE</h1>
+                    <p class="text-[#666666] mb-6 md:mb-8 text-[13px] md:text-[16px]">Express your feelings with our premium roses.</p>
+                    <button class="bg-[#ff5252] hover:bg-[#e04343] text-white font-bold text-[10px] md:text-[12px] py-3 px-6 md:py-3.5 md:px-8 rounded-full transition-colors tracking-wide uppercase shadow-sm">SHOP NOW</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <button id="hero-prev" class="absolute left-2 sm:left-4 md:left-8 top-1/2 transform -translate-y-1/2 w-8 h-8 md:w-10 md:h-10 flex items-center justify-center text-[#2a2a2a] hover:text-[#ff5252] transition z-30">
+            <svg class="w-6 h-6 md:w-8 md:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+        </button>
+        <button id="hero-next" class="absolute right-2 sm:right-4 md:right-8 top-1/2 transform -translate-y-1/2 w-8 h-8 md:w-10 md:h-10 flex items-center justify-center text-[#2a2a2a] hover:text-[#ff5252] transition z-30">
+            <svg class="w-6 h-6 md:w-8 md:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+    </section>
+
+    <!-- Features -->
+    <section class="py-12 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="flex items-center space-x-4 animate-on-scroll">
+                    <div class="flex-shrink-0 relative w-14 h-14 flex items-center justify-center">
+                        <svg class="absolute inset-0 w-full h-full text-[#e84141] opacity-90" viewBox="0 0 100 100" fill="currentColor">
+                            <path d="M45.5,15C55.7,11.2,69.5,16,77.5,25C85.5,34,87.8,47.2,85,58.5C82.2,69.8,74.3,79.2,63.5,84C52.7,88.8,39,89,28,83.5C17,78,8.7,66.8,5.5,54.5C2.3,42.2,4.2,28.8,11.5,19.5C18.8,10.2,35.3,18.8,45.5,15Z" />
+                        </svg>
+                        <svg class="w-6 h-6 text-white relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 16a2 2 0 11-4 0 2 2 0 014 0zm12 0a2 2 0 11-4 0 2 2 0 014 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8h12v8H3z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 8h3l3 4v4h-6"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-[13px] text-[#2a2a2a] mb-1">Free Delivery</h4>
+                        <p class="text-[11px] text-[#888888] leading-relaxed">Free shipping around the<br>world for all orders over $120</p>
+                    </div>
+                </div>
+                <!-- Feature 2 -->
+                <div class="flex items-center space-x-4 animate-on-scroll delay-100">
+                    <div class="flex-shrink-0 relative w-14 h-14 flex items-center justify-center">
+                        <svg class="absolute inset-0 w-full h-full text-[#41d3cd] opacity-90" viewBox="0 0 100 100" fill="url(#grad2)">
+                            <defs><linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#41d3cd;stop-opacity:1" /><stop offset="100%" style="stop-color:#9e41d3;stop-opacity:1" /></linearGradient></defs>
+                            <path d="M48.5,13C60.2,12.5,73,18,79.5,28.5C86,39,86.2,54.5,80.5,66C74.8,77.5,63.2,85,50.5,86C37.8,87,24,81.5,15.5,71C7,60.5,3.8,45,8.5,32.5C13.2,20,25.8,10.5,36.5,11.5C41.2,11.9,44.8,13.2,48.5,13Z" />
+                        </svg>
+                        <svg class="w-6 h-6 text-white relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-[13px] text-[#2a2a2a] mb-1">Online Order</h4>
+                        <p class="text-[11px] text-[#888888] leading-relaxed">Don't worry you can order<br>Online by our Site</p>
+                    </div>
+                </div>
+                <!-- Feature 3 -->
+                <div class="flex items-center space-x-4 animate-on-scroll delay-200">
+                    <div class="flex-shrink-0 relative w-14 h-14 flex items-center justify-center">
+                        <svg class="absolute inset-0 w-full h-full text-[#833ab4] opacity-90" viewBox="0 0 100 100" fill="url(#grad3)">
+                            <defs><linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#b841d3;stop-opacity:1" /><stop offset="100%" style="stop-color:#4158d3;stop-opacity:1" /></linearGradient></defs>
+                            <path d="M52.5,14C63.2,14.8,74.5,20.2,80.5,29.5C86.5,38.8,87.2,52,82.5,63.5C77.8,75,67.7,84.8,55.5,87C43.3,89.2,29,83.8,20.5,74.5C12,65.2,9.3,52,11.5,39.5C13.7,27,20.8,15.2,31.5,12.5C38.3,10.8,46.8,13.5,52.5,14Z" />
+                        </svg>
+                        <svg class="w-6 h-6 text-white relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 21.5C12 21.5 5 16 5 9.5C5 5.5 8 2.5 12 2.5C16 2.5 19 5.5 19 9.5C19 16 12 21.5 12 21.5Z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 21.5V12"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-[13px] text-[#2a2a2a] mb-1">Freshness</h4>
+                        <p class="text-[11px] text-[#888888] leading-relaxed">You have freshness flowers<br>every single order</p>
+                    </div>
+                </div>
+                <!-- Feature 4 -->
+                <div class="flex items-center space-x-4 animate-on-scroll delay-300">
+                    <div class="flex-shrink-0 relative w-14 h-14 flex items-center justify-center">
+                        <svg class="absolute inset-0 w-full h-full text-[#b2f252] opacity-90" viewBox="0 0 100 100" fill="currentColor">
+                            <path d="M49.5,14C60.2,12.5,73,15.2,80.5,23.5C88,31.8,90.2,45.7,85.5,57C80.8,68.3,69.2,77,57.5,82C45.8,87,34,88.3,23.5,83.5C13,78.7,3.8,67.8,2.5,55.5C1.2,43.2,7.8,29.5,16.5,20.5C25.2,11.5,36.2,15.2,49.5,14Z" />
+                        </svg>
+                        <svg class="w-6 h-6 text-white relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-[13px] text-[#2a2a2a] mb-1">Made By Artists</h4>
+                        <p class="text-[11px] text-[#888888] leading-relaxed">World for all made by artists<br>orders over now</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Products -->
+    <section class="py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-[26px] md:text-[34px] font-bold mb-3 md:mb-4 brand-font text-[#2a2a2a] tracking-wide">New Products</h2>
+            <p class="text-[#666666] mb-8 md:mb-12 max-w-2xl mx-auto text-[13px] md:text-[15px] leading-relaxed">A perfect blend of creativity, energy, communication, happiness and love. Let us<br class="hidden md:block"> arrange a smile for you.</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <!-- Item 1 -->
+                <div class="group animate-on-scroll">
+                    <div class="relative overflow-hidden mb-5 h-[320px] flex items-center justify-center bg-[#f4f4f4]">
+                        <span class="absolute top-4 left-4 text-[10px] font-bold py-1 px-3 rounded-full text-white bg-[#ff5252] tracking-wide">Soldout</span>
+                        <img src="images/product_3.webp" alt="Spring Snowflake" class="object-cover w-full h-full group-hover:scale-105 transition duration-500 mix-blend-multiply">
+                    </div>
+                    <div class="flex justify-center text-[#ffbb38] text-[12px] mb-2 space-x-0.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-[13px] text-[#2a2a2a] mb-1.5 tracking-wide">Spring Snowflake</h3>
+                    <p class="text-[13px] font-bold"><span class="text-[#ff5252]">$19.00</span> <span class="text-[#888888] line-through ml-1 font-normal">$29.00</span></p>
+                </div>
+                <!-- Item 2 -->
+                <div class="group animate-on-scroll delay-100">
+                    <div class="relative overflow-hidden mb-5 h-[320px] flex items-center justify-center bg-[#f4f4f4]">
+                        <img src="images/product_2.webp" alt="Rock Soapwort" class="object-cover w-full h-full group-hover:scale-105 transition duration-500 mix-blend-multiply">
+                    </div>
+                    <div class="flex justify-center text-[#ffbb38] text-[12px] mb-2 space-x-0.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-[13px] text-[#2a2a2a] mb-1.5 tracking-wide">Rock Soapwort</h3>
+                    <p class="text-[13px] font-bold"><span class="text-[#ff5252]">$50.00</span></p>
+                </div>
+                <!-- Item 3 -->
+                <div class="group animate-on-scroll delay-200">
+                    <div class="relative overflow-hidden mb-5 h-[320px] flex items-center justify-center bg-[#f4f4f4]">
+                        <span class="absolute top-4 left-4 text-[10px] font-bold py-1 px-2.5 rounded-full text-white bg-[#333333] tracking-wide">-35%</span>
+                        <img src="images/product_1.webp" alt="Scarlet Sage" class="object-cover w-full h-full group-hover:scale-105 transition duration-500 mix-blend-multiply">
+                        <div class="absolute right-3 top-1/2 transform -translate-y-1/2 bg-white text-center py-2 px-3 flex flex-col space-y-1.5 text-[#2a2a2a]">
+                            <div class="font-bold leading-none text-[12px]">00<span class="block text-[9px] font-normal text-gray-500 mt-1">Days</span></div>
+                            <div class="font-bold leading-none text-[12px]">00<span class="block text-[9px] font-normal text-gray-500 mt-1">Hour</span></div>
+                            <div class="font-bold leading-none text-[12px]">00<span class="block text-[9px] font-normal text-gray-500 mt-1">mint</span></div>
+                            <div class="font-bold leading-none text-[12px]">00<span class="block text-[9px] font-normal text-gray-500 mt-1">Sec</span></div>
+                        </div>
+                    </div>
+                    <div class="flex justify-center text-[#ffbb38] text-[12px] mb-2 space-x-0.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-[13px] text-[#2a2a2a] mb-1.5 tracking-wide">Scarlet Sage</h3>
+                    <p class="text-[13px] font-bold"><span class="text-[#ff5252]">$39.00</span> <span class="text-[#888888] line-through ml-1 font-normal">$60.00</span></p>
+                </div>
+                <!-- Item 4 -->
+                <div class="group animate-on-scroll delay-300">
+                    <div class="relative overflow-hidden mb-5 h-[320px] flex items-center justify-center bg-[#f4f4f4]">
+                        <img src="images/product_4.webp" alt="Foxglove Flower" class="object-cover w-full h-full group-hover:scale-105 transition duration-500 mix-blend-multiply">
+                    </div>
+                    <div class="flex justify-center text-[#ffbb38] text-[12px] mb-2 space-x-0.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-[13px] text-[#2a2a2a] mb-1.5 tracking-wide">Foxglove Flower</h3>
+                    <p class="text-[13px] font-bold"><span class="text-[#ff5252]">$79.00</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surprise Section -->
+    <section class="py-12 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-8 md:gap-20">
+                <div class="w-full md:w-1/2 animate-on-scroll">
+                    <img src="images/banner_tulips.webp" alt="Flower Arrangement" class="w-full object-cover shadow-sm rounded-lg md:rounded-none">
+                </div>
+                <div class="w-full md:w-1/2 text-center md:text-left animate-on-scroll delay-200">
+                    <h2 class="text-[22px] md:text-[28px] leading-[1.3] md:leading-[1.2] font-semibold text-[#2a2a2a] mb-4 md:mb-6">Suprise Your Valentine! Let us arrange a smile For Her.</h2>
+                    <p class="text-[#666666] text-[13px] md:text-[14px] mb-6 md:mb-8 leading-relaxed max-w-lg mx-auto md:mx-0">Where flowers are our inspiration to create lasting memories. Whatever the occasion inspiration to create lasting memories....</p>
+                    <ul class="space-y-3 mb-8 md:mb-10 text-[13px] md:text-[14px] text-[#1d1d1d] text-left inline-block md:block">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-[#1d1d1d] rounded-full mr-3 shrink-0"></span> Hand picked just for you.</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-[#1d1d1d] rounded-full mr-3 shrink-0"></span> Hand picked just for you.</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-[#1d1d1d] rounded-full mr-3 shrink-0"></span> Hand picked just for.</li>
+                    </ul>
+                    <div class="block">
+                        <button class="bg-[#ff5252] hover:bg-[#e04343] text-white font-bold text-[11px] md:text-[12px] py-3 px-6 md:py-3.5 md:px-8 rounded-full transition-colors tracking-wide uppercase shadow-sm">More Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Items -->
+    <section class="py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-[26px] md:text-[34px] font-bold mb-3 md:mb-4 brand-font text-[#2a2a2a] tracking-wide">Featured Items</h2>
+            <p class="text-[#666666] mb-8 md:mb-12 max-w-2xl mx-auto text-[13px] md:text-[16px] leading-relaxed">A perfect blend of creativity, energy, communication, happiness and love. Let us<br class="hidden md:block"> arrange a smile for you.</p>
+            
+            <div class="flex flex-wrap justify-center gap-4 md:space-x-8 mb-8 md:mb-12 text-[12px] md:text-[14px] font-bold text-[#ff5252] uppercase tracking-wider" id="filter-buttons">
+                <button data-filter="all" class="filter-btn border-b-[1.5px] border-[#ff5252] pb-1">New</button>
+                <button data-filter="featured" class="filter-btn hover:border-b-[1.5px] hover:border-[#ff5252] pb-1 transition-all border-transparent border-b-[1.5px]">Featured</button>
+                <button data-filter="best-sellers" class="filter-btn hover:border-b-[1.5px] hover:border-[#ff5252] pb-1 transition-all border-transparent border-b-[1.5px]">Best Sellers</button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 gap-y-12 text-center">
+                <!-- 1 -->
+                <div class="group product-item animate-on-scroll" data-category="featured">
+                    <div class="relative overflow-hidden mb-5 h-[320px] flex items-center justify-center">
+                        <span class="absolute top-4 left-4 text-[10px] font-bold py-1 px-2.5 rounded-full text-white bg-[#333333] tracking-wide">-34%</span>
+                        <img src="images/product_1.webp" alt="Lity Majesty Palm" class="object-cover w-full h-full group-hover:scale-105 transition duration-500 mix-blend-multiply">
+                    </div>
+                    <div class="flex justify-center text-[#ffbb38] text-[12px] mb-2 space-x-0.5">
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-[13px] text-[#2a2a2a] mb-2 tracking-wide">Lity Majesty Palm</h3>
+                    <p class="text-[13px] font-bold"><span class="text-[#ff5252]">$19.00</span> <span class="text-[#888888] line-through ml-1.5 font-normal">$29.00</span></p>
+                </div>
+                <!-- 2 -->
+                <div class="group product-item animate-on-scroll delay-100" data-category="best-sellers">
+                    <div class="relative overflow-hidden mb-5 h-[320px] flex items-center justify-center">
+                        <span class="absolute top-4 left-4 text-[10px] font-bold py-1 px-2.5 rounded-full text-white bg-[#333333] tracking-wide">-10%</span>
+                        <img src="images/product_2.webp" alt="Wild Roses" class="object-cover w-full h-full group-hover:scale-105 transition duration-500 mix-blend-multiply">
+                    </div>
+                    <div class="flex justify-center text-[#ffbb38] text-[12px] mb-2 space-x-0.5">
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-[13px] text-[#2a2a2a] mb-2 tracking-wide">Wild Roses</h3>
+                    <p class="text-[13px] font-bold"><span class="text-[#ff5252]">$19.00</span> <span class="text-[#888888] line-through ml-1.5 font-normal">$21.00</span></p>
+                </div>
+                <!-- 3 -->
+                <div class="group product-item animate-on-scroll delay-200" data-category="featured">
+                    <div class="relative overflow-hidden mb-5 h-[320px] flex items-center justify-center">
+                        <span class="absolute top-4 left-4 text-[10px] font-bold py-1 px-3 rounded-full text-white bg-[#ff5252] tracking-wide">Soldout</span>
+                        <img src="images/product_3.webp" alt="Spring Snowflake" class="object-cover w-full h-full group-hover:scale-105 transition duration-500 mix-blend-multiply">
+                    </div>
+                    <div class="flex justify-center text-[#ffbb38] text-[12px] mb-2 space-x-0.5">
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-[13px] text-[#2a2a2a] mb-2 tracking-wide">Spring Snowflake</h3>
+                    <p class="text-[13px] font-bold"><span class="text-[#ff5252]">$19.00</span> <span class="text-[#888888] line-through ml-1.5 font-normal">$29.00</span></p>
+                </div>
+                <!-- 4 -->
+                <div class="group product-item animate-on-scroll delay-300" data-category="best-sellers">
+                    <div class="relative overflow-hidden mb-5 h-[320px] flex items-center justify-center">
+                        <span class="absolute top-4 left-4 text-[10px] font-bold py-1 px-2.5 rounded-full text-white bg-[#333333] tracking-wide">-27%</span>
+                        <img src="images/product_4.webp" alt="Rock Soapwort" class="object-cover w-full h-full group-hover:scale-105 transition duration-500 mix-blend-multiply">
+                    </div>
+                    <div class="flex justify-center text-[#ffbb38] text-[12px] mb-2 space-x-0.5">
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-[13px] text-[#2a2a2a] mb-2 tracking-wide">Rock Soapwort</h3>
+                    <p class="text-[13px] font-bold"><span class="text-[#ff5252]">$55.00</span> <span class="text-[#888888] line-through ml-1.5 font-normal">$75.00</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Banner -->
+    <section class="py-14 relative bg-cover bg-center overflow-hidden" style="background-image: url('images/testimonial_bg.webp');">
+        <div class="absolute inset-0 bg-white bg-opacity-40"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center h-[300px] flex items-center justify-center">
+            
+            <div id="testimonial-container" class="relative w-full h-full">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-slide absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full transition-opacity duration-700 opacity-100 z-10 px-4 md:px-0">
+                    <p class="text-[15px] sm:text-lg md:text-xl font-serif italic text-gray-800 mb-6 md:mb-8 leading-relaxed">
+                        "It's nice to have a flower shop in town, but it's really essential. George & Flora - THANK YOU EVERYONE FOR YOUR SUPPORT!"
+                    </p>
+                    <div class="flex flex-col items-center">
+                        <img src="images/testi_person.webp" alt="testimonial image" class="w-12 h-12 md:w-16 md:h-16 rounded-full mb-2 md:mb-3 shadow-md object-cover">
+                        <h4 class="font-bold text-[13px] md:text-base text-gray-900">Julia Paul</h4>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-slide absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full transition-opacity duration-700 opacity-0 z-0 pointer-events-none px-4 md:px-0">
+                    <p class="text-[15px] sm:text-lg md:text-xl font-serif italic text-gray-800 mb-6 md:mb-8 leading-relaxed">
+                        "The most beautiful flowers I have ever received! The arrangement was stunning and lasted for days. Highly recommended."
+                    </p>
+                    <div class="flex flex-col items-center">
+                        <img src="images/expert_1.webp" alt="testimonial image" class="w-12 h-12 md:w-16 md:h-16 rounded-full mb-2 md:mb-3 shadow-md object-cover">
+                        <h4 class="font-bold text-[13px] md:text-base text-gray-900">Emma Smith</h4>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-slide absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full transition-opacity duration-700 opacity-0 z-0 pointer-events-none px-4 md:px-0">
+                    <p class="text-[15px] sm:text-lg md:text-xl font-serif italic text-gray-800 mb-6 md:mb-8 leading-relaxed">
+                        "Incredible service and same-day delivery saved my anniversary. The premium roses were absolutely perfect!"
+                    </p>
+                    <div class="flex flex-col items-center">
+                        <img src="images/expert_2.webp" alt="testimonial image" class="w-12 h-12 md:w-16 md:h-16 rounded-full mb-2 md:mb-3 shadow-md object-cover">
+                        <h4 class="font-bold text-[13px] md:text-base text-gray-900">Michael Ross</h4>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        <button id="prev-testimonial" class="absolute left-4 md:left-44 top-1/2 -translate-y-1/2 text-gray-900 hover:text-red-500 z-20"><svg class="w-4 h-4 md:w-8 md:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+        <button id="next-testimonial" class="absolute right-4 md:right-44 top-1/2 -translate-y-1/2 text-gray-900 hover:text-red-500 z-20"><svg class="w-4 h-4 md:w-8 md:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+    </section>
+
+    <!-- Flower Experts -->
+    <section class="py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-[26px] md:text-3xl font-bold mb-3 md:mb-4 text-[#2a2a2a]">Flower Experts</h2>
+            <p class="text-[#666666] mb-8 md:mb-12 max-w-2xl mx-auto text-[13px] md:text-[15px]">A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-0 max-w-5xl mx-auto">
+                <div class="flex flex-col items-center animate-on-scroll">
+                    <img src="images/expert_1.webp" alt="Emma" class="w-56 h-56 rounded-full object-cover shadow-sm mb-4">
+                    <h3 class="font-bold text-lg">Emma Johnson</h3>
+                    <p class="text-gray-500 text-sm">FLORIST</p>
+                </div>
+                <div class="flex flex-col items-center animate-on-scroll delay-100">
+                    <img src="images/expert_2.webp" alt="Olivia" class="w-56 h-56 rounded-full object-cover shadow-sm mb-4">
+                    <h3 class="font-bold text-lg">Olivia Smith</h3>
+                    <p class="text-gray-500 text-sm">EVENT PLANNER</p>
+                </div>
+                <div class="flex flex-col items-center animate-on-scroll delay-200">
+                    <img src="images/expert_1.webp" alt="Sophia" class="w-56 h-56 rounded-full object-cover shadow-sm mb-4">
+                    <h3 class="font-bold text-lg">Sophia Brown</h3>
+                    <p class="text-gray-500 text-sm">DESIGNER</p>
+                </div>
+                <div class="flex flex-col items-center animate-on-scroll delay-300">
+                    <img src="images/expert_2.webp" alt="Charlotte" class="w-56 h-56 rounded-full object-cover shadow-sm mb-4">
+                    <h3 class="font-bold text-lg">Charlotte Davis</h3>
+                    <p class="text-gray-500 text-sm">FLORIST</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- From Our Blog -->
+    <section class="bg-[#f9f9f9] py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-[26px] md:text-[34px] font-bold mb-3 md:mb-4 brand-font text-[#2a2a2a] tracking-wide">From Our Blog</h2>
+            <p class="text-[#666666] mb-10 md:mb-14 max-w-2xl mx-auto text-[13px] md:text-[14px] leading-relaxed">A perfect blend of creativity, energy, communication, happiness and love. Let us<br class="hidden md:block"> arrange a smile for you.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                <!-- Blog 1 -->
+                <div class="bg-transparent group animate-on-scroll">
+                    <div class="overflow-hidden mb-5">
+                        <img src="images/blog_1.webp" alt="Flower Beauty" class="w-full h-[250px] object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[17px] text-[#2a2a2a] mb-2">Flower Beauty</h3>
+                        <p class="text-[12px] font-bold mb-4 text-[#666666]">By <span class="text-[#ff5252]">Shopify Team HasTheme / August 12, 2022</span></p>
+                        <p class="text-[#666666] text-[13px] mb-6 leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incidid...</p>
+                        <div class="border-t border-gray-200 pt-4 flex justify-between items-center">
+                            <a href="#" class="text-[#777777] font-semibold text-[12px] underline hover:text-[#2a2a2a] transition">Continue Reading</a>
+                            <div class="flex items-center text-[#777777] text-[13px] font-semibold">
+                                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg> 0
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 2 -->
+                <div class="bg-transparent group animate-on-scroll delay-100">
+                    <div class="overflow-hidden mb-5">
+                        <img src="images/blog_2.webp" alt="Local Florists" class="w-full h-[250px] object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[17px] text-[#2a2a2a] mb-2">Local Florists</h3>
+                        <p class="text-[12px] font-bold mb-4 text-[#666666]">By <span class="text-[#ff5252]">Shopify Team HasTheme / August 12, 2022</span></p>
+                        <p class="text-[#666666] text-[13px] mb-6 leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incidid...</p>
+                        <div class="border-t border-gray-200 pt-4 flex justify-between items-center">
+                            <a href="#" class="text-[#777777] font-semibold text-[12px] underline hover:text-[#2a2a2a] transition">Continue Reading</a>
+                            <div class="flex items-center text-[#777777] text-[13px] font-semibold">
+                                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg> 0
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 3 -->
+                <div class="bg-transparent group animate-on-scroll delay-200">
+                    <div class="overflow-hidden mb-5">
+                        <img src="images/blog_3.webp" alt="Flower Power" class="w-full h-[250px] object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-[17px] text-[#2a2a2a] mb-2">Flower Power</h3>
+                        <p class="text-[12px] font-bold mb-4 text-[#666666]">By <span class="text-[#ff5252]">Shopify Team HasTheme / August 12, 2022</span></p>
+                        <p class="text-[#666666] text-[13px] mb-6 leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incidid...</p>
+                        <div class="border-t border-gray-200 pt-4 flex justify-between items-center">
+                            <a href="#" class="text-[#777777] font-semibold text-[12px] underline hover:text-[#2a2a2a] transition">Continue Reading</a>
+                            <div class="flex items-center text-[#777777] text-[13px] font-semibold">
+                                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg> 0
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Read More Button -->
+            <div class="mt-16 text-center">
+                <a href="#" class="inline-block text-[#2a2a2a] underline font-semibold text-[13px] uppercase tracking-wider hover:text-[#ff5252] transition duration-300">
+                    Read more blogs
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 md:py-24 bg-white animate-on-scroll">
+        <div class="max-w-2xl mx-auto px-4 text-center">
+            <h2 class="text-[26px] md:text-[34px] font-bold mb-8 md:mb-14 brand-font text-[#2a2a2a] tracking-wide">Join The Colorful Bunch!</h2>
+            <form class="flex items-center border-b-[1.5px] border-[#a0a0a0] pb-2 px-1">
+                <svg class="w-[18px] h-[18px] text-[#555555] mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                <input type="email" placeholder="Your email address" class="flex-1 bg-transparent border-none focus:outline-none text-[13px] text-[#555555] placeholder-[#888888]" required>
+                <button type="submit" class="text-[11px] font-bold text-[#666666] hover:text-[#2a2a2a] transition tracking-wider uppercase ml-4">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#262626] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8 gap-y-12 mb-16">
+                <!-- Brand -->
+                <div class="lg:col-span-2 pr-0 lg:pr-8">
+                    <div class="flex items-center text-white mb-6">
+                        <svg class="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="11"></circle>
+                            <path d="M12 21v-7"></path>
+                            <path d="M12 14C9.5 14 7 11.5 7 8"></path>
+                            <path d="M12 14C14.5 14 17 11.5 17 8"></path>
+                            <path d="M12 14c-1.5 1.5-2.5 3.5-2.5 5.5"></path>
+                            <path d="M12 14c1.5 1.5 2.5 3.5 2.5 5.5"></path>
+                            <path d="M9.5 8c0-1.5-1-2.5-2.5-2.5S4.5 6.5 4.5 8 5.5 10.5 7 10.5"></path>
+                            <path d="M14.5 8c0-1.5 1-2.5 2.5-2.5S19.5 6.5 19.5 8 18.5 10.5 17 10.5"></path>
+                        </svg>
+                        <span class="text-[28px] font-serif font-semibold ml-3 tracking-wide">Kngu.</span>
+                    </div>
+                    <p class="text-[14px] text-gray-300 leading-loose mb-6">
+                        A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#" class="w-9 h-9 rounded-full bg-white text-[#262626] flex items-center justify-center hover:bg-gray-200 transition">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-white text-[#262626] flex items-center justify-center hover:bg-gray-200 transition">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-white text-[#262626] flex items-center justify-center hover:bg-gray-200 transition font-bold text-[13px]">
+                            G+
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-white text-[#262626] flex items-center justify-center hover:bg-gray-200 transition">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M21.582 6.186c-.23-.86-.908-1.538-1.768-1.768C18.254 4 12 4 12 4s-6.254 0-7.814.418c-.86.23-1.538.908-1.768 1.768C2 7.746 2 12 2 12s0 4.254.418 5.814c.23.86.908 1.538 1.768 1.768C5.746 20 12 20 12 20s6.254 0 7.814-.418c.86-.23 1.538-.908 1.768-1.768C22 16.254 22 12 22 12s0-4.254-.418-5.814zM9.999 15.595V8.405L16.256 12l-6.257 3.595z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Information -->
+                <div>
+                    <h4 class="text-white font-bold mb-5 text-[13px] tracking-wide uppercase">Information</h4>
+                    <ul class="space-y-3.5 text-[14px] text-gray-300">
+                        <li><a href="#" class="hover:text-white transition">Search Terms</a></li>
+                        <li><a href="#" class="hover:text-white transition">Advanced Search</a></li>
+                        <li><a href="#" class="hover:text-white transition">Helps & Faqs</a></li>
+                        <li><a href="#" class="hover:text-white transition">Store Location</a></li>
+                        <li><a href="#" class="hover:text-white transition">Orders & Returns</a></li>
+                    </ul>
+                </div>
+
+                <!-- My Account -->
+                <div>
+                    <h4 class="text-white font-bold mb-5 text-[13px] tracking-wide uppercase">My Account</h4>
+                    <ul class="space-y-3.5 text-[14px] text-gray-300">
+                        <li><a href="#" class="hover:text-white transition">Delivery</a></li>
+                        <li><a href="#" class="hover:text-white transition">Legal Notice</a></li>
+                        <li><a href="#" class="hover:text-white transition">Secure payment</a></li>
+                        <li><a href="#" class="hover:text-white transition">Sitemap</a></li>
+                        <li><a href="#" class="hover:text-white transition">About us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Help -->
+                <div>
+                    <h4 class="text-white font-bold mb-5 text-[13px] tracking-wide uppercase">Help</h4>
+                    <ul class="space-y-3.5 text-[14px] text-gray-300">
+                        <li><a href="#" class="hover:text-white transition">FAQ's</a></li>
+                        <li><a href="#" class="hover:text-white transition">Pricing Plans</a></li>
+                        <li><a href="#" class="hover:text-white transition">Track</a></li>
+                        <li><a href="#" class="hover:text-white transition">Your Order</a></li>
+                        <li><a href="#" class="hover:text-white transition">Returns</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Service -->
+                <div>
+                    <h4 class="text-white font-bold mb-5 text-[13px] tracking-wide uppercase">Customer Service</h4>
+                    <ul class="space-y-3.5 text-[14px] text-gray-300">
+                        <li><a href="#" class="hover:text-white transition">My Account</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Use</a></li>
+                        <li><a href="#" class="hover:text-white transition">Deliveries & Returns</a></li>
+                        <li><a href="#" class="hover:text-white transition">Gift card</a></li>
+                        <li><a href="#" class="hover:text-white transition">Legal Notice</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Row -->
+            <div class="mt-8 pt-4 flex flex-col md:flex-row justify-between items-center text-[13px] text-gray-300">
+                <p>Copyright 2026 . All Rights Reserved</p>
+                <div class="flex flex-wrap justify-center gap-2 mt-4 md:mt-0">
+                    <div class="w-12 h-7 bg-white rounded flex items-center justify-center shadow-sm">
+                        <span class="text-[11px] font-bold text-blue-800">VISA</span>
+                    </div>
+                    <div class="w-12 h-7 bg-white rounded flex items-center justify-center shadow-sm">
+                        <div class="flex">
+                            <div class="w-3.5 h-3.5 bg-red-500 rounded-full mix-blend-multiply opacity-90"></div>
+                            <div class="w-3.5 h-3.5 bg-yellow-500 rounded-full mix-blend-multiply opacity-90 -ml-1.5"></div>
+                        </div>
+                    </div>
+                    <div class="w-12 h-7 bg-white rounded flex items-center justify-center shadow-sm">
+                        <span class="text-[9px] font-bold text-blue-900 italic">PayPal</span>
+                    </div>
+                    <div class="w-12 h-7 bg-white rounded flex items-center justify-center shadow-sm">
+                        <span class="text-[10px] font-bold text-red-900">Skrill</span>
+                    </div>
+                    <div class="w-12 h-7 bg-white rounded flex items-center justify-center shadow-sm">
+                        <div class="flex">
+                            <div class="w-3 h-3 bg-blue-500 rounded-full mix-blend-multiply opacity-90"></div>
+                            <div class="w-3 h-3 bg-red-500 rounded-full mix-blend-multiply opacity-90 -ml-1"></div>
+                        </div>
+                    </div>
+                    <div class="w-12 h-7 bg-white rounded flex items-center justify-center shadow-sm flex-col leading-none pt-[3px]">
+                        <span class="text-[8px] font-bold text-blue-800 mb-[1px]">VISA</span>
+                        <span class="text-[5px] font-bold text-blue-800">Electron</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Very bottom black strip -->
+        <div class="bg-black h-8 w-full"></div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
